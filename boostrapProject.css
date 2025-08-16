@@ -1,0 +1,143 @@
+body {
+ background-color: black; 
+}
+#container{
+    height: 45vw;
+    width: 100vw;
+    background-image: url(https://wallpapers.com/images/hd/plain-grey-background-5o3v6nsmzga9pdkj.jpg),url(https://i.pinimg.com/originals/19/8b/2f/198b2f01e73b905772279616eccc7c65.jpg);
+    background-repeat: no repeat;
+    background-blend-mode: hard-light;
+    background-color: rgb(58, 58, 58);
+    z-index: 100;
+}
+
+.d-flex{
+    margin-right: 10vw;
+}
+
+.button{
+    padding: 20px 5px;
+}
+
+h1{
+    font-size: 65px;
+    font-weight: bolder;
+}
+p{
+font-weight: bolder;
+}
+
+#flex{
+    width: 800px;
+    align-items: center;
+    justify-content: center;
+    margin:200px auto;
+}
+
+
+#flex1{
+    align-items: start;
+    justify-content: start;
+}
+
+
+
+.container1{
+    border-top: 5px solid red;
+    border-top-left-radius: 7%;
+    border-top-right-radius: 7%;
+    background-image: linear-gradient(rgb(5, 5, 41),black);
+    
+   
+}
+
+.overflow{
+    height: 350px;
+    margin: 2rem 12rem 5rem;
+     display: flex;
+    justify-content: start;
+    align-items: center;
+    height: 300px;
+    width: 80vw;
+    /* overflow: auto;
+    scrollbar-width: none; */
+    background-color: black;
+
+}
+
+
+.card {
+    /* margin-top: 5vw; */
+    margin-right: 4rem;
+}
+
+.card:hover{
+    img{
+         transform: translateY(-10px);
+         border: 1px white solid;
+    }
+    aside{
+       transform: translateY(-10px);
+    }
+    background-color: black;
+  width: 14rem;
+    transition: 1s ease-in-out;
+
+
+}
+aside{
+    color: black;
+    font-size: 8rem;
+    font-weight: bolder;
+    /* outline: 2px white solid; */
+    position: absolute;
+    top: 8rem;
+    
+    left: -2rem;
+    -webkit-text-stroke: 2px white;
+     z-index:2;
+
+}
+
+.content-2{
+      height: 350px;
+    margin: 2rem 12rem 5rem;
+     display: flex;
+    justify-content: start;
+    align-items: center;
+    width: 80vw;
+    color: black;
+
+}
+main{
+       height: 350px;
+    margin: 2rem 12rem 5rem;
+     display: flex;
+    justify-content: start;
+    align-items: center;
+    width: 80vw;
+    color: black;
+}
+
+
+.card{
+    background-image: linear-gradient(to bottom,rgb(5, 5, 41),rgb(45, 23, 47));
+    color: rgb(165, 165, 165);
+}
+
+.card-body h5{
+    font-weight: bolder;
+    font-size: x-large;
+    color: white;
+}
+
+.card-body a{
+    font-size: 40px;
+    margin-left: 12rem;
+    color: hotpink;
+}
+
+.card-body #telescope{
+    padding-top:50px;
+    color: none;
+}
